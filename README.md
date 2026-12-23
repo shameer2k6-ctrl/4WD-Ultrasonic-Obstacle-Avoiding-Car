@@ -77,7 +77,7 @@ Shift-register control pins: `DIR_CLK = D4`, `DIR_EN = D7`, `DIR_SER = D8`, `DIR
 │   └── sensor_diagnostics/
 │       └── sensor_diagnostics.ino         # Interactive 4x HC-SR04 verifier & TRIG/ECHO swap detector
 └── docs/
-    └── media/                             # Placeholder for wiring diagrams, photos & demo clips
+    └── media/                             # Competition & 4WD chassis photographs (TechMesh & Voltfest 2026)
 ```
 
 ---
@@ -99,13 +99,24 @@ No third-party Arduino libraries are required.
 
 ---
 
-## Gallery & Media
+## Competition Builds & Highlights (TechMesh & NUST Voltfest 2026)
 
-> **[Placeholder — Visual Assets Pending]**  
-> Add hardware photographs, wiring schematic, and obstacle-avoidance demo GIF/video to `docs/media/` and embed them here:
-> - `docs/media/chassis-overview.jpg` — Full 4WD robot chassis photo
-> - `docs/media/wiring-diagram.png` — Arduino Uno + L293D Shield + 4× HC-SR04 wiring diagram
-> - `docs/media/demo.gif` — Autonomous obstacle-avoidance test run
+> **Hardware Variant Note:** The competition photographs below showcase earlier and competition-stage chassis variants built on the same **4WD Arduino Uno + L293D Motor Shield** platform (including a servo-mounted HC-SR04, auxiliary IR modules, buzzer, and 16×2 LCD telemetry display), whereas the firmware in this repository implements the **4-fixed-sensor HC-SR04 ultrasonic architecture** (Front, Left, Right, Rear).
+
+### NUST EME Voltfest 2026 — 1st Place (MCT Ventures)
+
+| | |
+| :---: | :---: |
+| ![Voltfest 2026 Stage Award](docs/media/01_cover_voltfest_stage_award.jpeg)<br>*Receiving the 1st Place award on stage at NUST EME Voltfest 2026.* | ![Voltfest 2026 Winner Certificate](docs/media/02_voltfest_winner_certificate.jpeg)<br>*Official 1st Place Winner Certificate awarded to The MCT Ventures at Voltfest 2026.* |
+| ![Voltfest 2026 Trophy, Certificate & Prize](docs/media/03_voltfest_trophy_certificate_prize.jpeg)<br>*1st Place trophy, winner certificate, and prize from NUST EME Voltfest 2026.* | ![Voltfest 4WD Robot Hardware Closeup](docs/media/04_voltfest_robot_closeup.jpeg)<br>*Competition 4WD Arduino Uno + L293D motor shield chassis closeup (servo-mounted HC-SR04 & LCD variant).* |
+
+### TechMesh Robotics Competition
+
+| | |
+| :---: | :---: |
+| ![TechMesh Certificate Award](docs/media/01_cover_techmesh_certificate_award.jpeg)<br>*Certificate award ceremony at the TechMesh robotics competition.* | ![TechMesh Team with 4WD Robot](docs/media/02_techmesh_team_with_robot.jpeg)<br>*MCT Ventures team with the 4WD robot chassis at TechMesh.* |
+| ![TechMesh Robot Hardware Closeup](docs/media/04_techmesh_robot_hardware_closeup.jpeg)<br>*Closeup of the Arduino Uno + L293D motor shield wiring, ultrasonic module, IR sensors, buzzer, and LCD display.* | ![TechMesh Arena Run Closeup](docs/media/03_techmesh_arena_run_closeup.jpeg)<br>*4WD robot navigating the TechMesh obstacle arena (closeup).* |
+| ![TechMesh Arena Run Wide View](docs/media/05_techmesh_arena_run_wide.jpeg)<br>*Wide view of the TechMesh competition arena run.* | ![TechMesh Team Candid](docs/media/06_techmesh_team_candid.jpeg)<br>*Team candid moment during TechMesh preparation.* |
 
 ---
 
